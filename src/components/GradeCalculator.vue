@@ -77,7 +77,7 @@ const resetVal = () => {
 </script>
 
 <template>
-  <section class="pt-20 mx-auto max-w-3xl min-h-screen">
+  <section class="pt-14 mx-auto max-w-3xl min-h-screen">
     <fieldset class="border border-gray-200 rounded-lg p-5 shadow">
       <div class=" space-y-3 md:space-y-0 md:flex justify-between">
         <div>
